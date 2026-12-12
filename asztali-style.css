@@ -1,0 +1,13 @@
+table{
+    border-collapse: collapse;
+    border:1px solid black;
+}
+tr, td{
+    border-collapse: collapse;
+    border:1px solid black;
+}
+body{
+    background-image: url("képek/asztali.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
