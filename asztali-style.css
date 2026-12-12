@@ -8,6 +8,6 @@ tr, td{
 }
 body{
     background-image: url("képek/asztali.png");
-    background-repeat: no-repeat;
-    background-size: cover;
+    background-repeat: 300px 300px;
+    background-size: 1800px 1000px;
 }

@@ -1,0 +1,7 @@
+body{
+    background-image: url("képek/torony.png");
+    background-repeat: 300px 300px;
+    background-size: 1800px 1000px;
+    margin-left:40px;
+    background-position:20% right;
+}
